@@ -149,3 +149,5 @@ More work: [Budget Management System](https://github.com/PulasthiTharaka/Budget-
 <p align="center">
   <picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"><img src="assets/footer-dark.svg" alt="Thanks for visiting" width="100%"></picture>
 </p>
+
+<!-- Profile links checked -->
