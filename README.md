@@ -136,10 +136,6 @@ More work: [Budget Management System](https://github.com/PulasthiTharaka/Budget-
   <picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=PulasthiTharaka&amp;background=35%2CFFF1F3%2CF5F3FF%2CEFF6FF&amp;border=C4B5FD&amp;ring=6D28D9&amp;fire=BE123C&amp;currStreakNum=1E1B4B&amp;sideNums=1E1B4B&amp;currStreakLabel=BE123C&amp;sideLabels=6D28D9&amp;dates=4B4576&amp;stroke=C4B5FD"><img src="https://streak-stats.demolab.com?user=PulasthiTharaka&amp;background=35%2C101B29%2C2E1065%2C4C0F2E&amp;border=5B21B6&amp;ring=A78BFA&amp;fire=FB7185&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FB7185&amp;sideLabels=C4B5FD&amp;dates=C7C2DE&amp;stroke=5B21B6" alt="GitHub contribution streak"></picture>
 </p>
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PulasthiTharaka&amp;theme=buefy"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PulasthiTharaka&amp;theme=jolly" alt="Contribution activity graph" width="90%"></picture>
-</p>
-
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-dark.svg" alt="" width="100%"></picture>
 
 <p align="center">
