@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://portfolio-9b9f7.web.app"><img src="https://img.shields.io/badge/Portfolio-BE123C?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/pulasthi-tharaka-2a44581a7"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/pulasthi-gunasekara-2a44581a7"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:pulasthith99@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
   <a href="https://medium.com/@pulasthith99"><img src="https://img.shields.io/badge/Medium-1E3A8A?style=for-the-badge&amp;logo=medium&amp;logoColor=white" alt="Medium"></a>
 </p>
