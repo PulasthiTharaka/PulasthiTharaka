@@ -59,7 +59,7 @@ I'm a **Senior Software Engineer at Ceylon Biscuits Limited (CBL Group)**. I bui
 <h3>DB Dump Monitoring</h3>
 <p>Dashboard that tracks daily PostgreSQL backups, with alerts and history.</p>
 <p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code></p>
-<p><sub>Private code</sub></p>
+<p><sub>Private repository</sub></p>
 </td>
 </tr>
 <tr>
@@ -68,14 +68,14 @@ I'm a **Senior Software Engineer at Ceylon Biscuits Limited (CBL Group)**. I bui
 <h3><a href="https://florabloom-e7e78.web.app">Flora Bloom</a></h3>
 <p>Online store and admin portal for a family plant and craft business.</p>
 <p><code>React</code> <code>Vite</code> <code>Firebase</code></p>
-<p><a href="https://florabloom-e7e78.web.app"><b>Live site</b></a> · <sub>Private code</sub></p>
+<p><a href="https://florabloom-e7e78.web.app"><b>Live site</b></a> · <sub>Private repository</sub></p>
 </td>
 <td width="33%" valign="top">
 <a href="https://aranaproducts-7485c.web.app"><img src="assets/projects/arana.jpg" alt="Arana Spices screenshot" width="100%"></a>
 <h3><a href="https://aranaproducts-7485c.web.app">Arana Spices</a></h3>
 <p>Bilingual store for Ceylon cinnamon and spices from Matara.</p>
 <p><code>React</code> <code>Firebase</code> <code>Cloudinary</code></p>
-<p><a href="https://aranaproducts-7485c.web.app"><b>Live site</b></a> · <sub>Private code</sub></p>
+<p><a href="https://aranaproducts-7485c.web.app"><b>Live site</b></a> · <sub>Private repository</sub></p>
 </td>
 <td width="33%" valign="top">
 <a href="https://portfolio-9b9f7.web.app"><img src="assets/projects/portfolio.jpg" alt="Portfolio screenshot" width="100%"></a>
@@ -94,11 +94,11 @@ I'm a **Senior Software Engineer at Ceylon Biscuits Limited (CBL Group)**. I bui
 <p><a href="https://github.com/PulasthiTharaka/Supermarket-OSGi-Microservices"><b>Code</b></a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/PulasthiTharaka/Koa-React-Posts-App"><img src="assets/projects/koa-posts.jpg" alt="Koa React Posts screenshot" width="100%"></a>
-<h3><a href="https://github.com/PulasthiTharaka/Koa-React-Posts-App">Koa React Posts</a></h3>
-<p>Full-stack posts app with a Koa REST API and a React front end.</p>
-<p><code>Koa.js</code> <code>React</code> <code>Node.js</code></p>
-<p><a href="https://github.com/PulasthiTharaka/Koa-React-Posts-App"><b>Code</b></a></p>
+<a href="https://common-4ffba.web.app"><img src="assets/projects/signaltrail.jpg" alt="SignalTrail screenshot" width="100%"></a>
+<h3><a href="https://common-4ffba.web.app">SignalTrail</a></h3>
+<p>Offline-first telemetry app with a dashboard that compares phones.</p>
+<p><code>Flutter</code> <code>Dart</code> <code>Leaflet</code></p>
+<p><a href="https://common-4ffba.web.app"><b>Live site</b></a> · <sub>Private repository</sub></p>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/PulasthiTharaka/Stroke-Prediction-ML-Models"><img src="assets/projects/stroke.jpg" alt="Stroke Prediction screenshot" width="100%"></a>
@@ -110,7 +110,7 @@ I'm a **Senior Software Engineer at Ceylon Biscuits Limited (CBL Group)**. I bui
 </tr>
 </table>
 
-More work: [Budget Management System](https://github.com/PulasthiTharaka/Budget-Management-System) (.NET 10 and Blazor), [Popcorn Scope](https://github.com/PulasthiTharaka/Popcorn-Scope-Cinema-Booking) (microservices) and [TourFlow](https://github.com/PulasthiTharaka/TourFlow) (React Native).
+More work: [Budget Management System](https://github.com/PulasthiTharaka/Budget-Management-System) (.NET 10 and Blazor), [Popcorn Scope](https://github.com/PulasthiTharaka/Popcorn-Scope-Cinema-Booking) (microservices), [Koa React Posts](https://github.com/PulasthiTharaka/Koa-React-Posts-App) (Koa and React) and [TourFlow](https://github.com/PulasthiTharaka/TourFlow) (React Native).
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-dark.svg" alt="" width="100%"></picture>
 
