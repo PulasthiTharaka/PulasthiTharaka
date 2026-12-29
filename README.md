@@ -48,11 +48,11 @@ I'm a **Senior Software Engineer at Ceylon Biscuits Limited (CBL Group)**. I bui
 <p><a href="https://github.com/PulasthiTharaka/CodeSentinel-AI"><b>Code</b></a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://tea-mate-1dac5.web.app"><img src="assets/projects/teamate.jpg" alt="TeaMate screenshot" width="100%"></a>
-<h3><a href="https://tea-mate-1dac5.web.app">TeaMate</a></h3>
+<img src="assets/projects/teamate.jpg" alt="TeaMate screenshot" width="100%">
+<h3>TeaMate</h3>
 <p>Office tea ordering in three languages, with a live kitchen board.</p>
 <p><code>React</code> <code>Tailwind</code> <code>Firebase</code></p>
-<p><a href="https://tea-mate-1dac5.web.app"><b>Live site</b></a> · <a href="https://github.com/PulasthiTharaka/TeaMate-Office-Tea-Counting-System"><b>Code</b></a></p>
+<p><sub>Private repository</sub></p>
 </td>
 <td width="33%" valign="top">
 <img src="assets/projects/db-dump.jpg" alt="DB Dump Monitoring screenshot" width="100%">
