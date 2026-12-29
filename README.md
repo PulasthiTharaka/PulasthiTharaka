@@ -57,7 +57,7 @@ I'm a **Senior Software Engineer at Ceylon Biscuits Limited (CBL Group)**. I bui
 <td width="33%" valign="top">
 <img src="assets/projects/db-dump.jpg" alt="DB Dump Monitoring screenshot" width="100%">
 <h3>DB Dump Monitoring</h3>
-<p>Dashboard that tracks daily PostgreSQL backups, with alerts and history.</p>
+<p>Dashboard that tracks daily PostgreSQL backups, with failure status and history.</p>
 <p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code></p>
 <p><sub>Private repository</sub></p>
 </td>
