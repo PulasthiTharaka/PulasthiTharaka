@@ -128,12 +128,15 @@ More work: [Budget Management System](https://github.com/PulasthiTharaka/Budget-
 ## GitHub activity
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=PulasthiTharaka&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;hide=stars%2Cissues%2Ccontribs&amp;show=prs_merged&amp;bg_color=35%2CFFF1F3%2CF5F3FF%2CEFF6FF&amp;title_color=BE123C&amp;text_color=1E1B4B&amp;icon_color=6D28D9&amp;border_color=C4B5FD"><img src="https://github-stats-extended.vercel.app/api?username=PulasthiTharaka&amp;show_icons=true&amp;hide_rank=true&amp;include_all_commits=true&amp;hide=stars%2Cissues%2Ccontribs&amp;show=prs_merged&amp;bg_color=35%2C101B29%2C2E1065%2C4C0F2E&amp;title_color=FB7185&amp;text_color=EDE9FE&amp;icon_color=A78BFA&amp;border_color=5B21B6" alt="GitHub stats" height="180"></picture>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2FPulasthiTharaka%3Fy%3Dlast&amp;query=%24.total.lastYear&amp;label=Contributions%20in%20the%20last%20year&amp;color=9F1239&amp;labelColor=1E1B4B&amp;style=for-the-badge&amp;cacheSeconds=3600" alt="Contributions in the last year">
+</p>
+
+<p align="center">
   <picture><source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=PulasthiTharaka&amp;layout=compact&amp;langs_count=8&amp;hide=jupyter%20notebook%2Chtml%2Ccss&amp;bg_color=35%2CFFF1F3%2CF5F3FF%2CEFF6FF&amp;title_color=BE123C&amp;text_color=1E1B4B&amp;icon_color=6D28D9&amp;border_color=C4B5FD"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=PulasthiTharaka&amp;layout=compact&amp;langs_count=8&amp;hide=jupyter%20notebook%2Chtml%2Ccss&amp;bg_color=35%2C101B29%2C2E1065%2C4C0F2E&amp;title_color=FB7185&amp;text_color=EDE9FE&amp;icon_color=A78BFA&amp;border_color=5B21B6" alt="Top languages" height="180"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=PulasthiTharaka&amp;background=35%2CFFF1F3%2CF5F3FF%2CEFF6FF&amp;border=C4B5FD&amp;ring=6D28D9&amp;fire=BE123C&amp;currStreakNum=1E1B4B&amp;sideNums=1E1B4B&amp;currStreakLabel=BE123C&amp;sideLabels=6D28D9&amp;dates=4B4576&amp;stroke=C4B5FD"><img src="https://streak-stats.demolab.com?user=PulasthiTharaka&amp;background=35%2C101B29%2C2E1065%2C4C0F2E&amp;border=5B21B6&amp;ring=A78BFA&amp;fire=FB7185&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FB7185&amp;sideLabels=C4B5FD&amp;dates=C7C2DE&amp;stroke=5B21B6" alt="GitHub contribution streak"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=PulasthiTharaka&amp;mode=daily&amp;background=35%2CFFF1F3%2CF5F3FF%2CEFF6FF&amp;border=C4B5FD&amp;ring=6D28D9&amp;fire=BE123C&amp;currStreakNum=1E1B4B&amp;sideNums=1E1B4B&amp;currStreakLabel=BE123C&amp;sideLabels=6D28D9&amp;dates=4B4576&amp;stroke=C4B5FD"><img src="https://streak-stats.demolab.com/?user=PulasthiTharaka&amp;mode=daily&amp;background=35%2C101B29%2C2E1065%2C4C0F2E&amp;border=5B21B6&amp;ring=A78BFA&amp;fire=FB7185&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FB7185&amp;sideLabels=C4B5FD&amp;dates=C7C2DE&amp;stroke=5B21B6" alt="GitHub contribution streak"></picture>
 </p>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-dark.svg" alt="" width="100%"></picture>
